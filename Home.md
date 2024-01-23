@@ -6,4 +6,4 @@ Project Settings:
 * Engine -> General Settings -> Game Viewport Client Class = CommonGameViewportClient
 
 
-Gameplay Ability Ssystem
+[GameplayAbilitySystem](https://github.com/Traviadan/ShadowQuests/wiki/Gameplay-Ability-System)
