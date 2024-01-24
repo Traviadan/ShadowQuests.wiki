@@ -1,0 +1,1 @@
+Das Runnerteam besteht maximal aus 4 Runnern. Zu Spielbeginn startet man mit einem Runner, den man selber erstellt.
