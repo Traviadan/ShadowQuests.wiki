@@ -9,3 +9,5 @@ Plugins: Visual Studio Integration Tools, Common UI, GameplayAbilities, Convenie
 
 ### Common UI
 * Engine -> General Settings -> Game Viewport Client Class = CommonGameViewportClient
+* Game -> Common Input Setings -> Input Data = B_CommonInputData
+
